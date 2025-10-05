@@ -1,0 +1,53 @@
+[package]
+name = "zkp-auth-rust"
+version = "1.0.0"
+edition = "2021"
+authors = ["ZKP Team"]
+description = "Zero-Knowledge Proof Authentication System (Rust)"
+
+[[bin]]
+name = "zkp-server"
+path = "src/bin/server.rs"
+
+[[bin]]
+name = "zkp-client"
+path = "src/bin/client.rs"
+
+[dependencies]
+# Cryptography
+num-bigint = { version = "0.4", features = ["rand"] }
+num-traits = "0.2"
+num-integer = "0.1"
+rand = "0.8"
+sha2 = "0.10"
+hex = "0.4"
+
+# Prime number generation
+primal = "0.3"
+
+# Database
+rusqlite = { version = "0.31", features = ["bundled"] }
+
+# HTTP Server
+actix-web = "4.4"
+actix-rt = "2.9"
+
+# HTTP Client
+reqwest = { version = "0.11", features = ["json", "blocking"] }
+
+# Serialization
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# CLI
+clap = { version = "4.4", features = ["derive"] }
+
+# Time
+chrono = "0.4"
+
+# Error handling
+anyhow = "1.0"
+thiserror = "1.0"
+
+[dev-dependencies]
+tokio = { version = "1.35", features = ["full"] }

@@ -1,0 +1,66 @@
+# General
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.swo
+*.bak
+*.orig
+core
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.tox/
+.coverage
+coverage.xml
+python/.venv/
+python/venv/
+python/env/
+python/*.egg-info/
+python/.eggs/
+python/build/
+python/dist/
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+users.db
+test_*.db
+
+# Rust
+rust/target/
+**/*.rs.bk
+
+# C++/CMake
+cpp/build/
+**/*.o
+**/*.obj
+**/*.so
+**/*.dll
+**/*.dylib
+**/*.a
+**/*.lib
+**/*.exe
+**/*.out
+
+# IDE/Editor
+.vscode/
+.idea/
+*.iml
+
+# Env files (if used)
+.env
+.env.*
+.envrc
+
+# Node (not used currently, precaution)
+node_modules/
+package-lock.json
+
